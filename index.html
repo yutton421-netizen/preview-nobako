@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>古民家の宿 のばこ｜鹿島の古民家一棟貸し</title>
+<meta name="description" content="古民家の宿 のばこは、佐賀県鹿島市浜町にある一棟貸しの宿です。築150年の古民家をリノベーション。キッチンと冷蔵庫があり、駐車場とWi-Fiは無料です。ご予約・お問い合わせは電話090-3737-3682へ。">
+<meta property="og:title" content="古民家の宿 のばこ｜鹿島の古民家一棟貸し">
+<meta property="og:description" content="築150年を、まるごと一棟。鹿島・浜町に泊まる。ご予約・お問い合わせは電話で承ります。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1564844494-514f4324f405?rect=0,700,3648,2600&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<meta name="theme-color" content="#22282a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322282a'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23eceeeb' font-family='serif'%3E%E3%81%AE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Zen+Antique&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "古民家の宿 のばこ",
+  "address": { "@type": "PostalAddress", "addressRegion": "佐賀県", "addressLocality": "鹿島市", "streetAddress": "浜町" },
+  "telephone": "090-3737-3682"
+}
+</script>
+<style>
+:root {
+  /* 色: 瓦の墨・漆喰の白・板戸の赤茶（赤茶は電話ボタン専用） */
+  --ink: #22282a; --ink-soft: #505a5c; --plaster: #eceeeb; --plaster-dim: #b9c1c0; --door: #8f4327; --door-deep: #763520;
+  --line: rgba(34,40,42,.28); --line-light: rgba(236,238,235,.28);
+  /* 書体 */
+  --serif: "Zen Antique", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-logo: clamp(84px, 24vw, 104px); --fs-xl: 45px; --fs-l: 32px; --fs-m: 26px; --fs-s: 20px; --fs-body: 16px; --fs-note: 12px;
+  /* 余白・角丸 */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: 96px; --section: 96px; --gutter: 20px; --radius: 2px;
+  --bar: calc(56px + env(safe-area-inset-bottom));
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--ink); color: var(--ink); font: 400 var(--fs-body)/1.8 var(--sans); padding-bottom: var(--bar); }
+img { display: block; width: 100%; object-fit: cover; background: #4a5254; filter: saturate(.8) contrast(1.05); }
+a { color: inherit; }
+h1, h2, h3, .catch { font-family: var(--serif); font-weight: 400; line-height: 1.4; letter-spacing: .08em; }
+h2 { font-size: var(--fs-m); }
+h3 { font-size: var(--fs-s); }
+.phrase { display: inline-block; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--plaster); }
+.section-dark { background: var(--ink); color: var(--plaster); }
+.sublabel { display: block; margin-bottom: var(--s1); font: 400 var(--fs-note)/1.8 var(--serif); letter-spacing: .16em; color: var(--ink-soft); }
+.section-dark .sublabel { color: var(--plaster-dim); }
+.vertical { writing-mode: vertical-rl; }
+.tcy { display: inline-block; writing-mode: horizontal-tb; width: 1em; font-size: .68em; line-height: 1; letter-spacing: 0; white-space: nowrap; margin-block: .12em; }
+.tcy > span { display: block; width: max-content; margin-left: 50%; transform: translateX(-50%); }
+.nowrap { white-space: nowrap; }
+p { word-break: auto-phrase; text-wrap: pretty; }
+.photo-note { font-size: var(--fs-note); color: var(--plaster-dim); }
+
+/* 電話ボタン */
+.call-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 64px; padding: var(--s2) var(--s3); border-radius: var(--radius); background: var(--door); color: #fff; font-weight: 500; letter-spacing: .06em; line-height: 1.4; text-decoration: none; transition: background-color .2s; }
+.call-button:hover { background: var(--door-deep); }
+.call-button svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+
+/* ヘッダー */
+.site-header { position: absolute; z-index: 2; inset: 0 0 auto; color: #fff; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding-block: 12px; }
+.header-name { font-family: var(--serif); letter-spacing: .12em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--s2); border: 1px solid rgba(255,255,255,.6); border-radius: var(--radius); font-size: 14px; text-decoration: none; }
+.header-call:hover { background: rgba(255,255,255,.14); }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; align-items: flex-end; min-height: 640px; height: 100vh; height: 100svh; overflow: hidden; color: #fff; background: var(--ink); }
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img { height: 100%; object-position: 50% 0; animation: slow-zoom 20s ease-out forwards; transform-origin: 50% 40%; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24,29,31,.52) 0%, rgba(24,29,31,.56) 56%, rgba(24,29,31,.46) 68%, rgba(24,29,31,.88) 100%); }
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero-inner { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 88px; padding-bottom: calc(var(--s3) + env(safe-area-inset-bottom)); }
+.hero-title { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: flex-start; }
+.hero-name { font-size: var(--fs-logo); line-height: 1; letter-spacing: .06em; margin-right: -4px; }
+.hero .catch { font-size: 24px; line-height: 1.75; letter-spacing: .12em; padding-top: var(--s1); }
+.hero-lead { margin-bottom: var(--s2); }
+.hero .call-button { width: 100%; }
+
+/* 選ばれる理由 */
+.reason-list { list-style: none; margin-top: var(--s5); display: grid; gap: var(--s5); }
+.reason-item { border-top: 1px solid var(--line); padding-top: var(--s2); }
+.reason-item img { aspect-ratio: 3 / 2; height: auto; }
+.reason-number { display: block; font-family: var(--serif); font-size: var(--fs-s); line-height: 1.4; margin-bottom: var(--s2); }
+.reason-text { padding-top: var(--s3); }
+.reason-text h3 { margin-bottom: var(--s2); }
+
+/* 宿の紹介 */
+.stay { padding-top: 0; }
+.stay-wide { height: 78vh; height: 78svh; max-height: 860px; min-height: 440px; }
+.stay-intro { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: var(--s3); padding-block: var(--s5); }
+.stay-intro h2 { font-size: 28px; line-height: 1.7; letter-spacing: .12em; white-space: nowrap; }
+.stay-body { align-self: flex-end; max-width: 26em; }
+.stay-body p + p { margin-top: var(--s2); }
+.stay-pair { display: grid; gap: var(--s2); }
+.stay-tall { aspect-ratio: 3 / 4; height: auto; }
+.stay-side { aspect-ratio: 4 / 3; height: auto; margin-left: var(--s5); width: calc(100% - var(--s5)); }
+.stay .photo-note { margin-top: var(--s2); }
+
+/* 宿泊案内 */
+.hours { display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: var(--s2); margin-block: var(--s5) var(--s4); }
+.hours dt { font-size: 14px; }
+.hours dd { font: 400 var(--fs-xl)/1.2 var(--serif); }
+.hours-line { height: 1px; margin-bottom: 26px; background: var(--ink); }
+.guide-row { display: grid; grid-template-columns: 7em 1fr; gap: var(--s2); padding-block: var(--s2); border-top: 1px solid var(--line); }
+.guide-table { border-bottom: 1px solid var(--line); }
+.guide-row dt { color: var(--ink-soft); }
+.guide-call { margin-top: var(--s4); }
+.guide-call p { margin-bottom: var(--s2); }
+.guide-call .call-button { width: 100%; }
+
+/* アクセス */
+.access-grid { display: grid; gap: var(--s4); }
+.access address { font-style: normal; margin-top: var(--s4); }
+.access dt { font-size: 14px; color: var(--plaster-dim); }
+.access dd { margin-bottom: var(--s2); }
+.access dd a { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--serif); font-size: var(--fs-s); letter-spacing: .06em; }
+.map-link { display: inline-flex; align-items: center; min-height: 48px; padding-inline: var(--s3); border: 1px solid var(--line-light); border-radius: var(--radius); text-decoration: none; }
+.map-link:hover { border-color: var(--plaster); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: #4a5254; filter: saturate(.5); }
+
+/* よくある質問 */
+.faq-list { margin-top: var(--s4); border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-item h3 { font-family: var(--sans); font-weight: 500; font-size: var(--fs-body); letter-spacing: .02em; }
+.faq-question { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); width: 100%; min-height: 72px; padding-block: var(--s2); border: 0; background: none; color: inherit; font: inherit; line-height: 1.6; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .25s; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-question[aria-expanded="true"] .faq-mark::after { transform: none; }
+.faq-answer { padding-bottom: var(--s3); max-width: 40em; }
+
+/* 最終CTA */
+.closing-inner { display: flex; flex-direction: column; align-items: center; gap: var(--s5); }
+.closing h2 { font-size: var(--fs-l); line-height: 1.75; letter-spacing: .14em; white-space: nowrap; }
+.closing-action { width: 100%; text-align: center; }
+.closing .call-button { width: 100%; min-height: 80px; font-size: 18px; }
+.closing-number { margin-top: var(--s2); }
+.closing-number a, .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* フッター */
+.site-footer { background: var(--ink); color: var(--plaster); }
+.footer-inner { border-top: 1px solid var(--line-light); padding-block: var(--s4) var(--s3); }
+.footer-name { font-family: var(--serif); font-size: var(--fs-s); letter-spacing: .12em; }
+.footer-about { margin-top: var(--s2); }
+.footer-credit { margin-top: var(--s4); font-size: var(--fs-note); color: var(--plaster-dim); overflow-wrap: anywhere; }
+
+/* スマホ固定バー */
+.call-bar { position: fixed; z-index: 10; inset: auto 0 0; height: var(--bar); padding-bottom: env(safe-area-inset-bottom); display: flex; align-items: center; justify-content: center; gap: 12px; background: var(--door); color: #fff; font-weight: 500; letter-spacing: .1em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .25s, visibility .25s; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+.call-bar:focus-visible { outline-offset: -6px; }
+.call-bar svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* フェードイン（JavaScriptが動くときだけ隠す） */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+@media (min-width: 768px) {
+  :root { --fs-logo: 160px; --fs-xl: 56px; --fs-l: 40px; --fs-m: 32px; --fs-s: 24px; --section: 120px; --gutter: 40px; }
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+  .hero-photo img { object-position: 50% 40%; }
+  .hero-photo::after { background: linear-gradient(270deg, rgba(24,29,31,.6) 0%, rgba(24,29,31,.5) 45%, rgba(24,29,31,.3) 100%), linear-gradient(180deg, rgba(24,29,31,.3) 0%, rgba(24,29,31,0) 24%, rgba(24,29,31,0) 45%, rgba(24,29,31,.8) 100%); }
+  .hero-inner { padding-block: 96px 64px; }
+  .hero-title { position: absolute; top: 104px; right: var(--gutter); gap: var(--s4); justify-content: flex-start; }
+  .hero .catch { font-size: 32px; }
+  .hero-bottom { margin-top: auto; max-width: 24em; }
+  .hero-lead { margin-bottom: var(--s3); }
+  .hero .call-button, .guide-call .call-button { width: auto; padding-inline: var(--s4); }
+  .reason-list { gap: var(--s6); margin-top: var(--s6); }
+  .reason-item { display: grid; grid-template-columns: 56px 7fr 5fr; column-gap: var(--s4); padding-top: var(--s3); }
+  .reason-text { align-self: end; padding-top: 0; }
+  .reason-item:nth-child(even) { grid-template-columns: 56px 5fr 7fr; }
+  .reason-item:nth-child(even) img { order: 3; }
+  .stay-intro { padding-block: 120px; }
+  .stay-intro h2 { font-size: var(--fs-l); }
+  .stay-pair { grid-template-columns: 5fr 6fr; gap: var(--s4); align-items: end; }
+  .stay-side { margin-left: 0; width: 100%; }
+  .hours { max-width: 720px; gap: var(--s4); }
+  .hours-line { margin-bottom: 33px; }
+  .guide-row { grid-template-columns: 12em 1fr; padding-block: var(--s3); }
+  .guide-call { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); }
+  .guide-call p { margin: 0; }
+  .map iframe { height: 480px; }
+  .closing-inner { flex-direction: row-reverse; justify-content: center; gap: 120px; }
+  .closing-action { width: auto; }
+  .closing .call-button { width: auto; padding-inline: var(--s5); }
+}
+@media (min-width: 1024px) {
+  :root { --fs-logo: 192px; }
+  .hero .catch { font-size: 40px; }
+  .access-grid { grid-template-columns: 4fr 7fr; gap: var(--s5); }
+  .faq .container { display: grid; grid-template-columns: 4fr 7fr; gap: var(--s5); }
+  .faq-list { margin-top: 0; }
+}
+/* 高さの低いパソコン画面では名前を縮めて重なりを防ぐ */
+@media (min-width: 768px) and (max-height: 820px) {
+  :root { --fs-logo: 144px; }
+  .hero .catch { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container header-inner">
+    <p class="header-name">古民家の宿 のばこ</p>
+    <a class="header-call" href="tel:09037373682">電話する</a>
+  </div>
+</header>
+
+<main>
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <picture class="hero-photo">
+      <source media="(max-width: 767px)" srcset="https://images.unsplash.com/photo-1564844494-514f4324f405?rect=560,0,2080,3640&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop">
+      <img src="https://images.unsplash.com/photo-1564844494-514f4324f405?rect=0,700,3648,2600&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop" width="1600" height="1140" alt="瓦屋根と白い漆喰壁、板戸の前にもみじが枝を広げる日本家屋" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.previousElementSibling.remove();this.src='https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </picture>
+    <div class="container hero-inner">
+      <div class="hero-title">
+        <h1 class="hero-name vertical">のばこ</h1>
+        <p class="catch vertical">築<span class="tcy"><span>150</span></span>年を、まるごと一棟。<br>鹿島・浜町に泊まる。</p>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-lead">のばこは、佐賀県鹿島市浜町の古民家宿。<br>一棟貸しで、家ごとお使いいただけます。</p>
+        <a class="call-button" href="tel:09037373682"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>電話で予約・問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reasons">
+    <div class="container">
+      <h2 class="reveal"><span class="sublabel" lang="en">REASON</span><span class="phrase">泊まる理由は、</span><span class="phrase">家そのものにある。</span></h2>
+      <ol class="reason-list">
+        <li class="reason-item">
+          <span class="reason-number reveal">01</span>
+          <img class="reveal" src="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 560px, 100vw" width="1200" height="800" alt="長い年月で木目が深く刻まれた、黒褐色の板壁" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          <div class="reason-text reveal">
+            <h3>150年の家を、一組で使う</h3>
+            <p>築150年の古民家をリノベーションしました。客室ごとではなく、一棟貸しの宿です。隣の部屋を気にせず過ごせます。</p>
+          </div>
+        </li>
+        <li class="reason-item">
+          <span class="reason-number reveal">02</span>
+          <img class="reveal" src="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=bottom" srcset="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=bottom 800w, https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=bottom 1200w" sizes="(min-width: 768px) 560px, 100vw" width="1200" height="800" alt="黒い茶碗に盛った白いごはんと、椀に入った汁物" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          <div class="reason-text reveal">
+            <h3>台所があるから、献立は自由</h3>
+            <p>部屋にキッチンと冷蔵庫があります。買ってきた食材で自炊できます。食べる時間も、自分たちで決められます。</p>
+          </div>
+        </li>
+        <li class="reason-item">
+          <span class="reason-number reveal">03</span>
+          <img class="reveal" src="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 560px, 100vw" width="1200" height="800" alt="夕焼けを映す水田と、その脇を通る一本道" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          <div class="reason-text reveal">
+            <h3>車で着いて、そのまま長居</h3>
+            <p>駐車場は無料です。Wi-Fiも無料で使えます。車での旅にも、続けて何泊かする滞在にも向いています。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark stay">
+    <img class="stay-wide" src="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 180vw" width="1600" height="1067" alt="暗い板張りの土間から、開いた戸の向こうに緑の庭と飛び石が見える眺め" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    <div class="container">
+      <div class="stay-intro">
+        <h2 class="vertical reveal"><span class="sublabel" lang="en">STAY</span>戸を開ければ、<br>ここが今夜のわが家。</h2>
+        <div class="stay-body reveal">
+          <p>のばこがあるのは、鹿島市浜町。築150年の古民家に手を入れ、宿にしました。</p>
+          <p>借りるのは部屋ではなく、家一軒。荷物を置いたら、自分の家のように過ごせます。</p>
+        </div>
+      </div>
+      <div class="stay-pair">
+        <img class="stay-tall reveal" src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1000&amp;auto=format&amp;fit=crop 1000w" sizes="(min-width: 768px) 460px, 100vw" width="1000" height="1333" alt="山あいの水田の奥に建つ、瓦屋根の日本家屋" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1000&amp;auto=format&amp;fit=crop'">
+        <img class="stay-side reveal" src="https://images.unsplash.com/photo-1502726608965-2c36a41e23bd?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1502726608965-2c36a41e23bd?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1502726608965-2c36a41e23bd?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 550px, 100vw" width="1200" height="900" alt="木の棚に置かれた、乾いた花を挿した飴色の花器" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1557644978-f61037cfbe49?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+      </div>
+      <p class="photo-note">掲載写真はイメージです。</p>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-light guide">
+    <div class="container">
+      <h2 class="reveal"><span class="sublabel" lang="en">GUIDE</span><span class="phrase">着いた午後から翌朝まで、</span><span class="phrase">家は貸し切り。</span></h2>
+      <dl class="hours reveal">
+        <div><dt>チェックイン</dt><dd>15:00</dd></div>
+        <div class="hours-line" role="presentation"></div>
+        <div><dt>チェックアウト</dt><dd>10:00</dd></div>
+      </dl>
+      <dl class="guide-table reveal">
+        <div class="guide-row"><dt>貸し出し</dt><dd>古民家の一棟貸し</dd></div>
+        <div class="guide-row"><dt>部屋の設備</dt><dd>キッチン、冷蔵庫、<span class="nowrap">Wi-Fi（無料）</span></dd></div>
+        <div class="guide-row"><dt>駐車場</dt><dd>無料</dd></div>
+        <div class="guide-row"><dt>料金</dt><dd>お問い合わせください</dd></div>
+      </dl>
+      <div class="guide-call reveal">
+        <p>空き状況と料金は、電話でお答えします。<br>泊まりたい日を決めて、おかけください。</p>
+        <a class="call-button" href="tel:09037373682"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>電話で空きと料金を聞く</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark access">
+    <div class="container access-grid">
+      <div class="reveal">
+        <h2><span class="sublabel" lang="en">ACCESS</span><span class="phrase">めざすのは、</span><span class="phrase">鹿島の浜町。</span></h2>
+        <address>
+          <dl>
+            <dt>所在地</dt><dd>佐賀県鹿島市浜町</dd>
+            <dt>電話番号</dt><dd><a href="tel:09037373682">090-3737-3682</a></dd>
+          </dl>
+        </address>
+        <a class="map-link" href="https://maps.google.com/maps?q=佐賀県鹿島市浜町" target="_blank" rel="noopener">Googleマップで開く</a>
+      </div>
+      <div class="map reveal">
+        <iframe src="https://maps.google.com/maps?q=佐賀県鹿島市浜町&amp;output=embed" title="佐賀県鹿島市浜町の地図" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light faq">
+    <div class="container">
+      <h2 class="reveal"><span class="sublabel" lang="en">FAQ</span><span class="phrase">気になることに、</span><span class="phrase">先に答えます。</span></h2>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればよいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-1">電話で直接ご予約ください。空き状況と料金も、同じ電話で確認できるからです。番号は<a class="nowrap" href="tel:09037373682">090-3737-3682</a>です。</p>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">自炊はできますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-2">できます。部屋にキッチンと冷蔵庫があるためです。</p>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">駐車場はありますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-3">あります。無料の駐車場があるので、車でそのままお越しください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="section section-dark closing">
+    <div class="container closing-inner">
+      <h2 class="vertical reveal">築<span class="tcy"><span>150</span></span>年を、まるごと一棟。<br>鹿島・浜町に泊まる。</h2>
+      <div class="closing-action reveal">
+        <a class="call-button" href="tel:09037373682"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>電話で予約・問い合わせる</a>
+        <p class="closing-number"><a href="tel:09037373682">090-3737-3682</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-name">古民家の宿 のばこ</p>
+      <p>佐賀県鹿島市浜町</p>
+      <p><a href="tel:09037373682">090-3737-3682</a></p>
+      <p class="footer-about">このサイトは古民家の宿 のばこの紹介ページです。</p>
+      <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+    </div>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<a class="call-bar" id="call-bar" href="tel:09037373682"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>電話する</a>
+
+<script>
+(function () {
+  // よくある質問の開閉（JavaScriptが動かない環境では答えを開いたまま見せる）
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', open); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(answer.hidden); });
+  });
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) { bar.classList.add('is-visible'); return; }
+  // 固定バー: ファーストビューを過ぎたら表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+  // フェードイン: 同時に現れる要素は0.1秒ずつずらす
+  document.documentElement.classList.add('js');
+  var reveal = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.setProperty('--delay', i * 0.1 + 's');
+      e.target.classList.add('is-shown');
+      reveal.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(function (el) { reveal.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
